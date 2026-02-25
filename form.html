@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: whitesmoke;
+        }
+
+        header {
+            background-color: maroon;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: darkred;
+            text-align: center;
+            padding: 12px;
+        } 
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+            padding: 8px 12px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: maroon;
+        }
+        nav a.active {
+  
+         background-color: white;
+   
+          color: maroon;
+  
+         font-weight: bold;
+ 
+      border-radius: 5px;
+
+}
+
+        form {
+            background-color: white;
+            width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        .section-title {
+            color: navy;
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        button {
+            padding: 10px;
+            width: 48%;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 16px;
+        }
+
+        .submit-btn {
+            background-color: green;
+        }
+
+        .reset-btn {
+            background-color: red;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin: 20px auto;
+            text-decoration: none;
+            background-color: maroon;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Student Admission Form (Class XI / XII)</h1>
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="courses.html">Courses</a>
+    <a href="form.html" class="active">Admissions</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<form>
+
+    <div class="section-title">Personal Details</div>
+
+    <label>Full Name:</label>
+    <input type="text" required>
+
+    <label>Date of Birth:</label>
+    <input type="date" required>
+
+    <label>Gender:</label>
+    <select>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+
+    <label>Phone Number:</label>
+    <input type="tel"required>
+
+    <label>Email:</label>
+    <input type="email">
+
+    <label>Address:</label>
+    <textarea rows="3"></textarea>
+
+    <div class="section-title">Academic Details</div>
+
+    <label>Previous School Name:</label>
+    <input type="text">
+
+    <label>Percentage Obtained in Class X:</label>
+    <input type="number"required>
+
+    <label>Select Stream:</label>
+    <select>
+        <option>Science</option>
+        <option>Commerce</option>
+        <option>Arts</option>
+    </select>
+
+    <label>Subjects Selected:</label>
+    <textarea rows="3"></textarea>
+
+    <div class="section-title">Declaration</div>
+    <p>I hereby declare that the information provided above is true and correct.</p>
+
+    <label>Student Signature:</label>
+    <input type="text">
+
+    <br><br>
+
+    <button type="submit" class="submit-btn">Submit</button>
+    <button type="reset" class="reset-btn">Reset</button>
+
+</form>
+
+<a href="index.html" class="back-link">Back to Home</a>
+
+</body>
+</html>
